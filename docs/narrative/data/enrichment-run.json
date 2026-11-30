@@ -1,26 +1,26 @@
 {
   "agent_id": "hapa-narrative-enrichment",
   "dry_run": false,
-  "duration_ms": 208376,
-  "entries_enriched": 47,
-  "entries_seen": 47,
-  "finished_at": "2026-11-16T17:13:35Z",
-  "graphify_query_count": 205,
+  "duration_ms": 247503,
+  "entries_enriched": 49,
+  "entries_seen": 49,
+  "finished_at": "2026-11-30T17:20:05Z",
+  "graphify_query_count": 211,
   "ok": true,
   "output": "docs/narrative/data/entries.json",
-  "pass_id": "hapa_narrative_enrichment_1794849007",
+  "pass_id": "hapa_narrative_enrichment_1796058958",
   "pass_log": "docs/narrative/data/enrichment-log.ndjson",
-  "run_id": "hapa_narrative_enrichment_1794849007",
+  "run_id": "hapa_narrative_enrichment_1796058958",
   "schema": "hapa.narrative.enrichment_run.v1",
   "source_counts": {
     "bridges": 14022,
-    "hapa_nodes": 170,
+    "hapa_nodes": 190,
     "knowledge_bodies": 11,
     "skills": 55,
     "turns": 12329,
-    "wiki_articles": 546,
-    "wiki_files_changed": 60674
+    "wiki_articles": 824,
+    "wiki_files_changed": 60713
   },
-  "started_at": "2026-11-16T17:10:07Z",
+  "started_at": "2026-11-30T17:15:58Z",
   "warnings": []
 }
