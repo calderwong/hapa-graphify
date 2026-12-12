@@ -1,4 +1,6 @@
 {
+  "name": "Hapa Graphify",
+  "intention": "Hapa-standard graph compiler, Graphify wrapper, ecosystem ingest process, and graph query surface.",
   "schema": "hapa.node.manifest.v1",
   "id": "hapa-graphify",
   "display_name": "Hapa Graphify",
