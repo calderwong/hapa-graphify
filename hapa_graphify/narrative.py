@@ -42,7 +42,7 @@ STOPWORDS = {
 }
 
 PRIVATE_TEXT_PATTERNS = [
-    (re.compile(r"file:///?/Users/[^\s\]\)\"']+"), "file://local-private-path"),
+    (re.compile(r"file:///?/Users/[^\s\]\)\"']+"), "local-private-reference"),
     (re.compile(r"/Users/[^\s\]\)\"']+"), "/local-private-path"),
     (re.compile(r"@\[/local-private-path[^\]]*\]"), "@[local-private-path]"),
     (re.compile(r"\bcalderwong\b", re.IGNORECASE), "local-user"),

@@ -30,6 +30,7 @@ class NarrativeTests(unittest.TestCase):
         text = str(redacted)
         self.assertNotIn("/Users/calderwong", text)
         self.assertNotIn("file:///Users", text)
+        self.assertNotIn("file://", text)
         self.assertNotIn("calderwong", text)
         self.assertIn("local-private-path", text)
 
