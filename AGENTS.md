@@ -133,3 +133,7 @@ Use `docs/SKILLS.md` to choose the right ecosystem skill. Common pairings:
 .venv/bin/python -m hapa_graphify mcp tools --json
 .venv/bin/python -m unittest discover -s tests
 ```
+
+## Code and documentation always sync — 2026-12-25
+
+Push what you commit, at once. Code and documentation always sync to this repository's home on GitHub, public or private, and nobody asks Calder about it. Data that a running copy made follows `.hapa/sync.json`; without a rule it stays. Keys never go. Never force. The rule: [Code, documentation and data](https://github.com/calderwong/hapa/blob/main/docs/CODE_DOCS_AND_DATA.md).
