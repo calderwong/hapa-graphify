@@ -1,0 +1,45 @@
+{
+  "schema": "hapa.credit/1",
+  "name": "Hapa Graphify",
+  "what": "Reads the Hapa repositories and shows how they hang together, as a graph",
+  "shelf": "prototype",
+  "license": "MIT",
+  "elsewhere": [],
+  "reserved": [
+    "The name Hapa and its signs",
+    "Music, pictures and Avatars as characters, unless their own Card says otherwise",
+    "Packages that are only installed: each under its own license"
+  ],
+  "link": "https://github.com/calderwong/hapa-graphify",
+  "holds": [
+    {
+      "name": "Hapa.ai / Calder Wong"
+    }
+  ],
+  "made": [
+    {
+      "who": "Calder Wong",
+      "did": "the idea, the direction and the decisions",
+      "shows": "23 commits by December 27, 2026"
+    },
+    {
+      "who": "Claude Opus 5.6",
+      "did": "wrote along",
+      "shows": "1 commit by December 27, 2026"
+    }
+  ],
+  "contains": [],
+  "learned_from": [
+    {
+      "name": "Graphify",
+      "by": "Safi Shamsi and Graphify Labs",
+      "url": "https://github.com/safishamsi/graphify",
+      "what": "the graph engine it follows and works beside (Apache-2.0). It is installed apart and keeps its notice"
+    }
+  ],
+  "parents": [],
+  "gaps": [
+    "Which agent wrote which part before December 2026: most commits carry only the name of Calder Wong",
+    "Who taught the ideas in it: nobody has linked that here yet"
+  ]
+}

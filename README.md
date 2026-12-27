@@ -158,3 +158,7 @@ Record owners stay with their source-of-truth systems:
 - `hapa-graphify`: source registry, graph compilation runs, graph deltas, local graph outputs.
 
 Overwatch project id: `hapa-app-hapa-graphify`.
+
+## License
+
+[MIT](LICENSE): free to use, change and sell. The notice stays with it. Who made it, what is in it from others and what is not given: [NOTICE.md](NOTICE.md). Why this license: [Licenses and credit](https://github.com/calderwong/hapa/blob/main/docs/LICENSING.md).
